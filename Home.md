@@ -1,0 +1,2 @@
+## WELCOME TO THE WIKI PAGE FOR THE BLOG
+Check here often.
